@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { Image as Img, Project } from "@/content/types";
+import { isTodo, type Image as Img, type Project } from "@/content/types";
 
 /**
  * A "plate": one print in a montage. Either a screenshot, or a typeset card
@@ -34,7 +34,10 @@ export function ImagePlate({
 
 type CoverProject = Pick<Project, "title" | "stack" | "cover">;
 
-/** The project's screenshot, or a typeset card with its title and stack. */
+/**
+ * The project's screenshot, or a typeset card with its title and stack. A todo()
+ * cover gets the typeset card with the red placeholder chip in place of the stack.
+ */
 export function CoverPlate({
   project,
   sizes,
@@ -43,12 +46,17 @@ export function CoverPlate({
   depth,
   caption,
 }: Common & { project: CoverProject; sizes: string; priority?: boolean }) {
-  if (project.cover) {
-    return <ImagePlate image={project.cover} sizes={sizes} priority={priority} className={className} depth={depth} caption={caption} />;
+  const cover = project.cover;
+  if (cover && !isTodo(cover)) {
+    return <ImagePlate image={cover} sizes={sizes} priority={priority} className={className} depth={depth} caption={caption} />;
   }
   return (
     <figure className={`ph ph--type ph--ink ${className}`} data-depth={depth}>
-      <span className="t-label">{project.stack.slice(0, 3).join(" / ")}</span>
+      {cover ? (
+        <span className="todo relative z-[1] self-start">TODO: {cover.todo}</span>
+      ) : (
+        <span className="t-label">{project.stack.slice(0, 3).join(" / ")}</span>
+      )}
       <span className="t-title">{project.title}</span>
       {caption && <figcaption className="cap">{caption}</figcaption>}
     </figure>

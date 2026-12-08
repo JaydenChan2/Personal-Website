@@ -1,0 +1,393 @@
+%=====================================================================
+% MASTER RESUME (Jayden Chan)
+%
+% This is NOT a resume you send. It's the pool you copy from.
+% Every bullet ends with a tag comment so you can pull the right ones:
+%   [SWE]  general software engineering / software developer roles
+%   [FS]   full-stack / web dev roles
+%   [ML]   machine learning / data roles
+%   [LEAD] leadership, teaching, client-facing stuff
+%
+% To build a tailored 1-pager: copy this file, keep ~3-4 bullets per
+% experience and 2-3 projects, delete the rest.
+%
+% Rule: every number in here came from your current resume, your site,
+% or your repo README. Anything I wasn't sure about is a % TODO, not a bullet.
+%
+% Tense rule: current roles (WHN, WARG) use present tense, finished
+% roles and projects use past tense.
+%=====================================================================
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item #1}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{0pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-6pt}
+}
+
+% one-line stack under each experience (delete on the 1-pager if space is tight)
+\newcommand{\stackLine}[1]{\item[] \textit{\small Stack: #1}}
+
+\renewcommand\labelitemi{\small$\bullet$}
+\renewcommand\labelitemii{\small$\bullet$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt]\fontsize{9.5}{11.5}\selectfont}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Jayden Chan} \\ \vspace{2pt}
+    \small 647-616-5987 ~$|$~
+    \href{mailto:chanjayden31@gmail.com}{\underline{chanjayden31@gmail.com}} ~$|$~
+    \href{https://www.linkedin.com/in/jayden-d-chan/}{\underline{linkedin.com/in/jayden-d-chan}} ~$|$~
+    \href{https://github.com/JaydenChan2}{\underline{github.com/JaydenChan2}} ~$|$~
+    \href{https://jaydenchan.xyz}{\underline{jaydenchan.xyz}}
+    \vspace{-6pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Waterloo \& Wilfrid Laurier University}{May 2030}
+      {Bachelor of Computer Science \& Bachelor of Business Administration $|$ Double Degree, With Co-op}{Waterloo, Ontario}
+      \resumeItemListStart
+        % Pick ONE or TWO of these lines per resume depending on the role. * = in progress (Fall 2026).
+        \resumeItem{\textbf{CS Coursework:} Object-Oriented Software Development*, Logic \& Computation*, Elementary Algorithm Design \& Data Abstraction, Designing Functional Programs} % [SWE][FS]
+        % TODO: confirm you took CS 135 / CS 136 under those exact titles, and swap in any others you've finished
+        \resumeItem{\textbf{Math \& Stats:} Probability*, Linear Algebra, Calculus, Algebra} % [ML]
+        % TODO: confirm 1A/1B math course names (MATH 135/136/137/138) match what's on your transcript
+        \resumeItem{\textbf{Business Coursework:} Introduction to Financial Accounting*, Financial Management*, Organizational Behaviour*} % [FS][LEAD] good for fintech / product-y roles
+        % TODO: double check the official Laurier titles for BU 127, BU 283, BU 288 and add any first-year BU courses
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+  \vspace{-6pt}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        % Master list. On a real resume cut anything you couldn't talk about for 2 min in an interview.
+        \textbf{Languages}{: Python, TypeScript, JavaScript, Ruby, SQL, C/C++, Java, Bash, HTML/CSS} \\
+        \textbf{Frontend}{: React, Next.js (App Router), Vite, Tailwind CSS, React Router, Framer Motion, Web Audio API} \\
+        \textbf{Backend}{: Node.js, Express, Ruby on Rails, FastAPI, Flask, Gunicorn, Prisma, Pydantic, JWT/bcrypt auth} \\
+        \textbf{APIs \& Integrations}{: Shopify GraphQL Admin API, Stripe API, Gemini API, ElevenLabs API, Chrome Extensions API, WHO GHO, CDC, NOAA GFS, Open-Meteo, Copernicus CDS} \\
+        \textbf{ML \& Data}{: Pandas, NumPy, SciPy, scikit-learn, TensorFlow, OpenCV, MediaPipe, Librosa, basic-pitch, Demucs, faster-whisper, mir\_eval, NetCDF} \\
+        \textbf{Cloud, Databases \& Tools}{: PostgreSQL, SQLite, Supabase, Neon, Redis, Docker, Docker Compose, Git, GitHub Actions, Linux, Vercel, Render, Modal, AWS, MAVLink, Unity, MetaHuman} \\
+        \textbf{Testing}{: pytest, Minitest, Vitest, Supertest, Node.js test runner (node:test)} \\
+        \textbf{AI Tools}{: Claude Code, Codex} \\
+        \textbf{Concepts}{: REST API Design, ETL \& Data Pipelines, Feature Engineering, Data Imputation, Backtesting \& Lookahead-Bias Control, Caching, RAG, Computer Vision, Audio Signal Processing, Dynamic Programming (Viterbi), Concurrency \& Multiprocessing, Serverless Deployment, Authentication \& API Security, Accessibility (WCAG), Internationalization (i18n)}
+    }}
+\end{itemize}
+\vspace{-12pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+  %---------- World Health Network (current role, present tense) ----------
+      \resumeSubheading
+      {Software Engineer Intern}{May 2026 -- Present}
+      {World Health Network}{Remote}
+      \resumeItemListStart
+        \stackLine{Python, Pandas, NumPy, REST APIs, NOAA GFS, Open-Meteo, Fortran (simulation consumer)}
+        \resumeItem{Build a Python \textbf{ETL pipeline} ingesting vaccination, outbreak, and variant data from \textbf{4 public health APIs} including WHO, CDC, and OWID, with incremental updates feeding a Fortran simulation of \textbf{15+ pathogen variants}.} % [SWE][ML]
+        \resumeItem{Engineer predictive features from meteorological and infrastructure-quality data in Pandas, improving a pathogen transmission forecasting model by \textbf{4\% RMSE} over baseline.} % [ML]
+        \resumeItem{Design a tiered \textbf{data imputation} system using World Bank country classifications to fill missing vaccination series, tagging every imputed row with provenance metadata so downstream models can audit or exclude synthetic inputs.} % [ML][SWE]
+        \resumeItem{Integrate NOAA GFS and Open-Meteo weather APIs into the model's input pipeline, interpolating to \textbf{1km} resolution to replace \textbf{50km} grid approximations in transmission modeling.} % [ML][SWE]
+        \resumeItem{Normalize data from sources with different schemas, update cadences, and country coding into one consistent input format for the simulation, so new sources can be added without touching model code.} % [SWE] TODO: only keep this if it's actually how you structured it
+        % IDEAS (only if true, and add numbers if you have them):
+        %  - how often the pipeline runs / how it's scheduled (cron? manual?)
+        %  - rows or countries processed per run
+        %  - any validation checks you added that caught bad upstream data
+      \resumeItemListEnd
+
+  %---------- GENIBOO ----------
+    \resumeSubheading
+      {Full-Stack Developer}{July 2026 -- September 2026}
+      {GENIBOO (HRSPRO)}{Remote}
+      \resumeItemListStart
+        \stackLine{Next.js 16, React 19, TypeScript, Tailwind CSS v4, Stripe}
+        \resumeItem{Built and shipped the nonprofit's production site (\href{https://www.geniboo.ca}{\underline{geniboo.ca}}) in \textbf{Next.js 16} (App Router), React 19, TypeScript, and Tailwind v4, giving families one place to register for \textbf{9 program categories}.} % [FS]
+        \resumeItem{Integrated \textbf{Stripe} into payment and registration flows covering program fees, financial-assistance applications, and donations, keeping card data on Stripe and confirming payments server-side via signed webhooks.} % [FS][SWE]
+        % TODO: keep the webhook clause only if you can explain signature verification in an interview. Never say you "built" the Stripe API.
+        \resumeItem{Wrote a lightweight \textbf{i18n} layer and light/dark theme system with \textbf{no external dependencies}, switching the full site between English and French in place on the same URL.} % [FS][SWE]
+        % TODO (same one that's on your site): one line on HOW the translations are stored/typed and WHY you skipped next-intl etc. That's a great interview story.
+        \resumeItem{Gathered requirements directly from the organization's Executive Director through regular check-ins, translating program needs into scoped feature specifications prioritized against a fixed project brief.} % [LEAD][SWE]
+      \resumeItemListEnd
+
+  %---------- WARG (current role, present tense) ----------
+    \resumeSubheading
+      {Autonomy Engineer}{March 2026 -- Present}
+      {Waterloo Aerial Robotics Group (WARG)}{Waterloo, Ontario}
+      \resumeItemListStart
+        \stackLine{Python, multiprocessing, MAVLink, OpenCV}
+        \resumeItem{Design a concurrent worker system spanning \textbf{3 parallel processes} using Python's multiprocessing library, reducing command execution latency by \textbf{40\%} relative to the prior sequential implementation.} % [SWE]
+        \resumeItem{Process real-time drone telemetry at \textbf{50 Hz} via MAVLink, driving a closed-loop control system that delivers altitude and yaw corrections within \textbf{200ms} per command cycle.} % [SWE]
+        \resumeItem{Implement a \textbf{30fps} object detection system in OpenCV using HSV colorspace filtering, tracking targets across \textbf{5+ lighting conditions} in outdoor field tests.} % [ML][SWE]
+        % IDEAS (only if true): code review / PRs merged into the team repo, tests you wrote for the workers, flight tests you ran
+      \resumeItemListEnd
+
+  %---------- FuturIQ ----------
+    \resumeSubheading
+      {Software Developer Intern}{July 2024 -- October 2024}
+      {FuturIQ Inc.}{Brampton, Ontario}
+      \resumeItemListStart
+        \stackLine{Unity, MetaHuman, Python, JavaScript}
+        % TODO: confirm the web interface stack (plain JS? React?) and fix the stack line
+        \resumeItem{Built an interactive 3D digital human with \textbf{Unity} and \textbf{MetaHuman}, integrating it into the company's web app through an API; internal testing showed \textbf{$\sim$25\% longer} user sessions.} % [SWE][FS]
+        \resumeItem{Built a Python chatbot backend that generated content recommendations, saving an estimated \textbf{3 hours a week} of manual review.} % [SWE][ML]
+        \resumeItem{Built the web interface connecting users to the digital human and chatbot, wiring the frontend to the Python backend.} % [FS]
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-4pt}
+    \resumeSubHeadingListStart
+        %---------- Spike or Stay ----------
+    % Strong for Shopify specifically: real Admin API, Rails, and the pre-registration angle shows judgment.
+    \resumeProjectHeading
+        {\href{https://github.com/JaydenChan2/Shopify-Trend-Analyzer}{\underline{\textbf{Spike or Stay}}} $|$ \href{https://spike-or-stay-ecsk.onrender.com/}{\underline{Live}} $|$ \emph{\small Ruby on Rails 8, Python, scikit-learn, Shopify GraphQL Admin API, Wikipedia Pageviews API, Wikidata SPARQL, Docker, Render, GitHub Actions}}{2026}
+        % TODO: confirm the month
+        % Short heading for the 1-pager: Rails 8, Python, scikit-learn, Shopify GraphQL Admin API, Wikidata
+        % One-line summary (for tight resumes): Pre-registered backtest (n = 16, 75% LOO vs 62.5% baseline); Rails/Shopify app with parity-tested Ruby port, hindsight check, and Discover (cold scan 60s -> 6s); 193 tests, CSP, 5x faster warm loads.
+        \resumeItemListStart
+          % ---- Modelling and evaluation ----
+          \resumeItem{Built a \textbf{Shopify app} in Rails that labels a store's products as riding a lasting trend or a short-lived spike from Wikipedia pageview data, with a confidence score and per-feature reasons for each label.} % [FS][SWE][ML]
+          \resumeItem{Designed a \textbf{pre-registered backtest} on \textbf{32} candidate trends; logistic regression hit \textbf{75\%} leave-one-out accuracy (95\% CI 51--90\%, n = 16) vs \textbf{62.5\%} for a ``still rising'' baseline, with tests that inject fake future data to rule out \textbf{lookahead bias}.} % [ML]
+          % TODO: explain 32 candidates vs n = 16 (half excluded? only 16 labelled?). Still reads like a contradiction.
+          % ALT (standalone lookahead, older wording). Don't use with the bullet above, they overlap:
+          % \resumeItem{Prevented \textbf{lookahead bias} by limiting features to the first 6 weeks after a surge, with tests that inject fake future data and assert nothing changes, plus a replay mode that reruns the live app as of any past date.} % [ML][SWE]
+          \resumeItem{Added a \textbf{hindsight check} that scores replayed predictions against the following year using the backtest's own label rule, ported to \textbf{Ruby} and parity-tested against Python to \textbf{1e-9}, flagging in-sample trends so they aren't shown as accuracy.} % [ML][SWE]
+          % ---- Product and data engineering ----
+          \resumeItem{Built \textbf{Discover}, which ranks the top 5 rising products without a store by pooling 4 weeks of Wikipedia's most-read lists ($\sim$\textbf{2,400 articles}), filtering to products via Wikidata's type graph, and ranking by momentum, then running each through the same model checks.} % [SWE][ML][FS]
+          \resumeItem{Cut a cold Discover scan from \textbf{60--100s} to \textbf{$\sim$6s} by replacing fragile SPARQL path queries with a level-by-level graph walk, shipping a \textbf{6,800-type} snapshot, and running API calls in parallel batches within Wikidata's concurrency limits.} % [SWE]
+          \resumeItem{Integrated the \textbf{Shopify GraphQL Admin API} via client-credentials tokens refreshed before expiry, with a public demo mode that keeps each visitor's mapping fixes in their own session, layered over shared defaults.} % [FS][SWE]
+          % ---- Performance and quality ----
+          \resumeItem{Cut warm dashboard load from \textbf{1.2--1.6s} to \textbf{0.2--0.3s} ($5\times$) on Render's free tier with layered caching keyed on product and override fingerprints, a $\sim$15ms page shell, cache warming on boot, and a GitHub Actions keep-alive.} % [SWE][FS]
+          \resumeItem{Hardened the public deploy with a nonce-based \textbf{Content-Security-Policy}, per-IP rate limiting, and input validation, backed by \textbf{193 automated tests} and a dependency-free headless Chrome check for layout overflow and console errors.} % [SWE][FS]
+          % TODO: "accessible mobile nav" was in the old version of this bullet. Add back if still true.
+          % Interview prep:
+          %  - 75% vs 62.5% on 16 is 12 vs 10 correct. McNemar p = 0.69, not significant, CI overlaps the baseline. Say it yourself first; the pre-registration is the flex, not the number.
+          %  - Hindsight is still n = 1 clean out-of-sample call (Pop Mart). Everything else replayed is in-sample and the app labels it that way.
+          %  - Demo GIF uses the fidget spinner, which is in-sample (README says so). Don't present it as proof of accuracy.
+          %  - Momentum only sets the ORDER. Each card's label still comes from the surge rule + model, so a #2 can say "No surge detected". Say this before they ask.
+          %  - Why a 4-week pool: one week's most-read list usually has only 1-3 products, so top 5 needs a wider net. Trade-off: more candidates, some older items.
+          %  - 60s -> 6s story: profiled, found it was mostly network waits, parallelised within Wikidata's 5-query limit. A test then caught a real bug: "unknown value" blank nodes were being stored as types.
+          %  - Known weakness: news spikes can rank. April 2025, Wikidata classed the Pope's ring and the Shroud of Turin as clothing. Heuristic filter, and you can say exactly where it fails.
+          %  - The 5x came from profiling: caching the Shopify call barely helped, the real cost was labelling on a throttled CPU, so you cached finished results with keys that can't go stale.
+          %  - Why Wikipedia pageviews? Free, daily, long history, no API key. Weakness: not purchase intent.
+          %  - Why port to Ruby instead of a Python service? One deploy, no network hop, model is just coefficients.
+          %  - Don't say "production-grade" (free tier, SQLite, no accounts). "Deployed, hardened public demo" is accurate.
+          %  - Built with an AI assistant, so be able to walk through: onset + label rules, the momentum formula and why it adds 1, how cache keys avoid stale data, why Discover walks the type graph level by level.
+        \resumeItemListEnd
+      \vspace{-10pt}
+
+        %---------- Music to Sheet Converter ----------
+    % This is honestly your strongest ML project: real benchmark, held-out test set, your own algorithm, and it's live.
+    \resumeProjectHeading
+        {\href{https://github.com/JaydenChan2/Music-to-Sheet-Converter}{\underline{\textbf{Music to Sheet Converter}}} $|$ \href{https://music-to-sheet-converter.vercel.app/}{\underline{Live}} $|$ \emph{\small React, Vite, Tailwind CSS, Flask, basic-pitch, Demucs, Librosa, yt-dlp, ffmpeg, Web Audio API, Modal, Vercel}}{2026}
+        % TODO: confirm the year/month
+        % Short heading for the 1-pager: React, Flask, basic-pitch, Demucs, Librosa, Modal, Vercel
+        \resumeItemListStart
+          \resumeItem{Built a full-stack app that turns guitar recordings (MP3, WAV, FLAC, MP4 and more, or a YouTube/SoundCloud/Bandcamp link via \textbf{yt-dlp}) into playable tabs in 4/4 bars, with a React 19 + Vite + Tailwind frontend and a Flask API.} % [FS]
+          \resumeItem{Deployed the React frontend on \textbf{Vercel} and the Flask ML backend as a \textbf{serverless} CPU function on \textbf{Modal} that scales to zero when idle, keeping hosting costs to cents.} % [FS][SWE]
+          \resumeItem{Chained a multi-stage audio pipeline: ffmpeg decoding, \textbf{Demucs} (htdemucs\_6s) source separation to isolate guitar from vocals, drums, and bass, Spotify's \textbf{basic-pitch} for polyphonic note detection, and Librosa beat tracking to quantize notes onto a 16th-note grid.} % [ML][SWE]
+          \resumeItem{Implemented a \textbf{Viterbi} search over candidate string/fret positions that minimizes hand movement and finger stretch, turning raw pitches into fingerings a guitarist can actually play.} % [SWE][ML]
+          \resumeItem{Added \textbf{slide detection} by analyzing basic-pitch's pitch contours, separating slides (which sweep through the frets in between) from re-picks and hammer-ons (which jump), and notating them in the tab.} % [ML][SWE]
+          \resumeItem{Benchmarked the pipeline on \textbf{GuitarSet} (60 held-out clips, \textbf{11,280 notes}) with mir\_eval, reaching \textbf{71.3\%} note-onset F1 and \textbf{55.2\%} exact string-and-fret accuracy, tuning the only free parameter on a separate 20-clip validation split.} % [ML]
+          \resumeItem{Quantified the accuracy cost of readable output: raw basic-pitch notes score \textbf{79.2\%} onset F1, so snapping to a 16th-note tab costs about \textbf{8 points}, a tradeoff made deliberately for playability.} % [ML] alt to the bullet above if you want to show judgment instead of just scores
+          \resumeItem{Profiled the pipeline on a full-band 3-minute song, transcribing it in \textbf{6.2s} ($29\times$ faster than real time) and \textbf{17.5s} with Demucs guitar isolation; on CPU, source separation took $\sim$\textbf{90\%} of runtime (63 of 70s), so isolation became a toggle users can skip for solo recordings.} % [SWE][ML]
+          % Timings: local M4 Pro, models preloaded, 3 runs each, <0.5s variance. Prod on Modal is CPU-only so it'll be slower, especially with Demucs.
+          % TODO: time one real job on the live site (with and without isolation) and add it as a prod number
+          % TODO: only keep the "so isolation became a toggle" clause if that's actually why it's optional
+          \resumeItem{Built an in-browser guitar synth using \textbf{Karplus-Strong} plucked-string synthesis on the Web Audio API with \textbf{4 tones} (acoustic, nylon, clean, overdriven), 50--75\% slow-down, bar looping, a metronome, live bar highlighting with click-to-seek, and MIDI/TXT export.} % [FS][SWE]
+          \resumeItem{Supported \textbf{10 preset tunings} (Drop D, Open G, DADGAD, etc.) plus custom tunings and capo positions, writing frets relative to the capo and remembering the player's setup between sessions.} % [FS]
+          \resumeItem{Wrote a reproducible GuitarSet benchmark script plus a fast smoke test using a real recording and synthetic clips (including slides) for quick regression checks during development.} % [SWE][ML]
+          % Interview prep:
+          %  - basic-pitch was probably trained on GuitarSet, so note F1 may be inflated, but the fingering score is all yours. Say it unprompted.
+          %  - 44.8% of correctly detected notes were the right pitch on a different string. Those are often still playable; it's graded against one player's choice, so 55.2% understates usability.
+          %  - Benchmark is solo clean audio with Demucs off. Full band mixes would likely score lower.
+          %  - Don't cite Modal's "61 calls" as usage; it includes polling and your own tests.
+        \resumeItemListEnd
+      \vspace{-10pt}
+
+        %---------- Job Application Tracker ----------
+    % Your most complete SWE project now: real auth, deploy, caching, rate limits, an extension, and a small ML model.
+    \resumeProjectHeading
+        {\href{https://github.com/JaydenChan2/Job-Application-Tracker}{\underline{\textbf{Job Application Tracker}}} $|$ \href{https://job-application-tracker-nine-jade.vercel.app/}{\underline{Live}} $|$ \emph{\small Next.js, React, TypeScript, Node.js, Express, PostgreSQL, Prisma, Tailwind CSS, Chrome Extensions API}}{July 2026 -- Present}
+        % Short heading for the 1-pager: Next.js, TypeScript, Express, PostgreSQL, Prisma, Chrome Extensions API
+        % One-line summary (for tight resumes): Full-stack tracker + Chrome extension; ranks ~1,900 postings from ~80 companies against your resume (<50ms warm), with a Bayesian interview-chance model.
+        % Best 3-4 for SWE: architecture, recommendation engine, cache, ML predictor. For ML/data: predictor bullets + keyword matcher first.
+        \resumeItemListStart
+          % ---- Architecture and deployment ----
+          \resumeItem{Built a full-stack job search platform with a \textbf{Next.js 16} / React 19 frontend, an Express + TypeScript REST API, and a PostgreSQL database modeled in Prisma across \textbf{7 related models}.} % [FS][SWE]
+          \resumeItem{Implemented stateless \textbf{JWT authentication} with bcrypt password hashing and per-user data isolation across every API route.} % [SWE][FS]
+          \resumeItem{Deployed the frontend, API, and database separately to Vercel, Render, and Supabase, with Prisma migrations running automatically on each deploy and \textbf{Docker Compose} for local development.} % [FS][SWE]
+          \resumeItem{Hardened the API with input validation, origin-restricted CORS, request body-size limits, and centralized async error handling.} % [SWE]
+
+          % ---- Job discovery and matching ----
+          \resumeItem{Built a job \textbf{recommendation engine} that pulls recent postings from \textbf{$\sim$80 companies} through public Greenhouse, Lever, and Ashby APIs instead of scraping, and ranks them against the user's resume.} % [SWE][FS][ML]
+          \resumeItem{Filtered recommendations by match threshold, posting date, location or remote, and estimated seniority fit, merging the same role posted in multiple locations and excluding jobs already tracked or dismissed.} % [SWE][FS]
+          \resumeItem{Designed a shared \textbf{stale-while-revalidate} in-memory cache that scans \textbf{$\sim$1,900 postings} in $\sim$\textbf{20s} cold and returns results in \textbf{under 50ms} warm, refreshing in the background.} % [SWE]
+          \resumeItem{Resolved third-party rate limiting (\textbf{HTTP 429}) by capping each job board at \textbf{2 requests per refresh} and reusing unchanged postings between refreshes.} % [SWE]
+          \resumeItem{Built an ATS-style keyword matcher on a \textbf{143-skill taxonomy} with aliases, implication rules (PostgreSQL implies SQL), and weighting by mention frequency, showing users which skills matched and which are missing.} % [ML][SWE]
+          \resumeItem{Reduced false matches with minimum-evidence thresholds and by ignoring the hiring company's own name as a skill (e.g., ``GitLab'' being read as Git).} % [ML][SWE]
+          % TODO: if you ever measure false positives before/after on a set of postings, put the number here. Right now it's a fix, not a metric.
+
+          % ---- Machine learning ----
+          \resumeItem{Developed an interview-chance predictor using \textbf{Bayesian (MAP) logistic regression} over resume match, missing key skills, experience gap, role seniority, referrals, and time without a response.} % [ML]
+          \resumeItem{Set the model's priors from typical hiring-funnel rates and refit it to each user's own outcomes, reporting a likely range from the \textbf{posterior covariance} and the main factors behind each estimate.} % [ML]
+
+          % ---- Resume processing ----
+          \resumeItem{Built resume upload with text extraction from PDF, DOCX, and TXT (pdf.js, Mammoth), using \textbf{SHA-256} hashing of the extracted text to catch the same resume uploaded in different formats.} % [FS][SWE]
+          % TODO: confirm you hash the extracted text and not the raw file. If it's the raw file, it won't catch cross-format duplicates, so fix the wording.
+          \resumeItem{Wrote a heuristic parser that estimates years of experience from date ranges and detects current-student status to feed seniority matching.} % [SWE][ML]
+
+          % ---- Browser extension ----
+          \resumeItem{Built a \textbf{Chrome extension} that auto-saves an application when a ``submitted'' confirmation appears on \textbf{8 job platforms}, including LinkedIn, Indeed, Workday, and Greenhouse.} % [FS][SWE]
+          \resumeItem{Extracted job details from structured page data first, falling back to site-specific selectors, with duplicate-save prevention and an undo option.} % [FS][SWE]
+
+          % ---- Product features ----
+          \resumeItem{Built an application pipeline tracking \textbf{7 statuses} with automatic status-change history (logging every transition instead of overwriting), contacts, notes, deadlines, follow-up reminders, and a ``needs attention'' panel.} % [FS]
+          \resumeItem{Added pipeline analytics (response, interview, and offer rates), search, filtering, sorting, and CSV export.} % [FS]
+
+          % ---- Testing and evaluation ----
+          \resumeItem{Wrote \textbf{167} unit and HTTP-level integration tests (Vitest, Supertest) that run in $\sim$1.1s with no database or network, reaching \textbf{97\%} statement and \textbf{87\%} branch coverage.} % [SWE]
+          % TODO: confirm Vitest/Supertest are what's actually installed
+          \resumeItem{Verified the suite by injecting \textbf{5 deliberate bugs} (password check, status history, filters, dismissals, skill thresholds), all caught; the tests also surfaced \textbf{3 real bugs}, including graduates misread as current students, which understated years of experience.} % [SWE]
+          \resumeItem{Ran type checks, tests, and the skill-quality check in \textbf{GitHub Actions} on every push.} % [SWE]
+          % TODO: only keep this once the first Actions run is green
+          % ALT for ML roles, NOT a 1-pager bullet (it proves the code works, not that it predicts real interviews):
+          %\resumeItem{Verified the interview model's fitting code on synthetic data with known ground truth: AUC \textbf{0.821} vs a \textbf{0.823} ceiling, with calibration error falling from 5.1\% to 0.8\% as data grows.} % [ML]
+
+          % Interview prep:
+          %  - MAP logistic regression with few outcomes: the prior does most of the work until a user has a decent number of responses. Say that yourself. The design point is that it degrades gracefully instead of overfitting 3 data points.
+          %  - "Likely range from posterior covariance" = Laplace approximation around the MAP estimate. Be ready to explain that in one sentence.
+          %  - Be able to say where the funnel-rate priors came from.
+          %  - Keyword matcher is lexical, not semantic. It'll miss "built REST services" vs "API design". Taxonomy + implications is the trade-off you picked over embeddings (cheap, explainable, shows missing skills).
+          %  - Stale-while-revalidate: first visitor after expiry gets old data instantly, refresh runs in the background. Know what happens if two requests trigger a refresh at once.
+          %  - Why public ATS APIs instead of scraping: stable JSON, allowed, no breakage when a careers page redesigns. Downside: only companies on Greenhouse/Lever/Ashby.
+          %  - Extension: what "structured data" means here (JSON-LD JobPosting?) and how you detect the confirmation without false triggers.
+        \resumeItemListEnd
+      \vspace{-10pt}
+
+    %---------- Lynx ----------
+    \resumeProjectHeading
+        {\href{https://github.com/JaydenChan2/Lynx}{\underline{\textbf{Lynx $|$ Hack Canada 2026}}} $|$ \emph{\small Python, FastAPI, RAG, Google Gemini, ElevenLabs, React}}{March 2026}
+        \resumeItemListStart
+          \resumeItem{Designed and implemented a \textbf{RAG} pipeline in FastAPI that parsed \textbf{50+ pages} of technical IP documentation into a structured knowledge graph, cutting manual analysis time from several hours to \textbf{under 2 minutes}.} % [ML][SWE]
+          % TODO (still open from before): is "knowledge graph" accurate, or is it closer to structured chunks/embeddings? Use whatever you'd actually defend.
+          \resumeItem{Built a REST API layer connecting document ingestion to an investor-matching engine, achieving \textbf{85\% mandate-alignment accuracy} across \textbf{40+ investor profiles}.} % [SWE][ML]
+          % TODO: say how the 85% was measured (e.g. "on a hand-labelled set of N startup/investor pairs") or drop the number
+          \resumeItem{Made the pitch simulator \textbf{async end to end}, running Gemini persona generation and ElevenLabs voice synthesis concurrently to keep each turn under \textbf{800ms}.} % [SWE][FS]
+          \resumeItem{Integrated Google Gemini for AI-generated investor personas and ElevenLabs for synthetic voice output, powering a real-time adversarial pitch simulator.} % [ML][FS]
+          % TODO: say what YOU built vs the team (it's a team project). Interviewers will ask.
+        \resumeItemListEnd
+      \vspace{-10pt}
+
+    %---------- Facet (repo: chud-ai) ----------
+    \resumeProjectHeading
+        {\href{https://github.com/JaydenChan2/chud-ai}{\underline{\textbf{Facet}}} $|$ \href{https://chudjs.vercel.app/}{\underline{Live}} $|$ \emph{\small Python, Flask, MediaPipe, OpenCV, NumPy}}{2025}
+        \resumeItemListStart
+          \resumeItem{Built a real-time computer vision service in Python/Flask that tracks \textbf{468 facial landmarks} per frame with MediaPipe and OpenCV at under \textbf{50ms per frame} (24fps) from a standard webcam.} % [ML][SWE]
+          \resumeItem{Wrote a NumPy geometry engine that converts landmark coordinates into \textbf{5 facial proportion metrics}, streamed live to a browser dashboard.} % [SWE][FS]
+          \resumeItem{Averaged each metric over a \textbf{10-second} scan window instead of scoring single frames, trading instant feedback for results that stay consistent across runs despite head-pose and lighting noise.} % [ML]
+        \resumeItemListEnd
+      \vspace{-10pt}
+
+    %---------- Personal site + activity tracker ----------
+    \resumeProjectHeading
+        {\href{https://github.com/JaydenChan2/Personal-Website}{\underline{\textbf{Personal Website \& Activity Tracker}}} $|$ \href{https://jaydenchan.xyz}{\underline{Live}} $|$ \emph{\small Next.js, TypeScript, Tailwind CSS, Supabase, Vercel}}{2026}
+        \resumeItemListStart
+          \resumeItem{Modeled activity logging as a stream of \textbf{switch events} (each log starts a new activity and ends the previous one), deriving session durations from the gaps between entries so logging from the iOS Shortcut takes a single tap.} % [SWE]
+          \resumeItem{Built server-rendered \textbf{SVG charts} with CSS-only hover and a shared scale across categories, each paired with a screen-reader table of the same data, so the activity page needs no charting library or client JavaScript.} % [FS] accessibility angle
+          \resumeItem{Kept all site content (projects, experience, bio) in TypeScript files separate from UI code, with a \texttt{todo()} helper that renders missing info as a red placeholder so unfinished content can't ship unnoticed.} % [FS][SWE]
+          \resumeItem{Wrote a \textbf{local Supabase mock server} with optional seeded data, letting the full tracker flow (Shortcut POST to \texttt{/activity} page) be tested end to end without a real database.} % [SWE]
+          \resumeItem{Accessed Supabase from a server-only module using plain \texttt{fetch} instead of the SDK, keeping the service-role key out of the client bundle, and cached the public summary for \textbf{15 minutes} to limit database reads.} % [FS][SWE]
+        \resumeItemListEnd
+
+    % Left out on purpose:
+    %  - Stock Analyzer (Stock-Prediction repo): you said it doesn't actually work. Also maybe take it off your site.
+    %  - Inflation predictor: add once it works.
+
+    \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+
+%-----------LEADERSHIP-----------
+\section{Leadership}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Founder, President \& Instructor}{September 2024 -- June 2025}
+      {AI and Game Development Club, Dufferin-Peel Catholic DSB}{Brampton, Ontario}
+      % TODO: add your high school's name if you want it here instead of the board
+      \resumeItemListStart
+        \resumeItem{Founded the club and grew it to \textbf{40+ active members}, building the full curriculum from scratch and teaching weekly.} % [LEAD]
+        \resumeItem{Taught CNNs and RNNs in \textbf{TensorFlow} across \textbf{8+ hands-on workshops}.} % [LEAD][ML]
+        \resumeItem{Led teams to \textbf{4th and 5th place} at the 2025 Dufferin-Peel board-wide competition, the school's best result to date.} % [LEAD]
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}

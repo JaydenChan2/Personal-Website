@@ -30,8 +30,11 @@ export type Project = {
   stack: string[];
   live?: Text;
   source?: string;
-  /** Screenshot used for the card, the home preview and the top of the project page. */
-  cover?: Image;
+  /**
+   * Screenshot used for the card, the home preview and the top of the project page.
+   * todo("…") while there's no usable screenshot: it renders as the red placeholder.
+   */
+  cover?: Image | Todo;
   /** Extra screenshots shown on the project page. */
   gallery?: (Image & { caption: string })[];
   /** Click-to-load YouTube demo on the project page. */
@@ -66,6 +69,8 @@ export type Role = {
   current?: boolean;
   /** One plain-language line: what I did, readable by anyone. */
   summary: string;
+  /** The role's stack line from the master resume. Leave out while it's unconfirmed there. */
+  stack?: string[];
   /** Slug of a related project page. */
   project?: string;
   /**

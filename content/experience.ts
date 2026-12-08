@@ -12,7 +12,8 @@ export const experience: Role[] = [
     end: "Present",
     location: "Remote",
     current: true,
-    summary: "Built the pipeline that feeds public-health data into disease-spread forecasts.",
+    summary: "Build the pipeline that feeds public-health and weather data into a disease-spread forecast.",
+    stack: ["Python", "Pandas", "NumPy", "REST APIs", "NOAA GFS", "Open-Meteo", "Fortran (simulation consumer)"],
   },
   {
     id: "geniboo",
@@ -23,7 +24,8 @@ export const experience: Role[] = [
     start: "Jul 2026",
     end: "Sep 2026",
     location: "Remote",
-    summary: "Built a bilingual website where families sign up and pay for kids' programs.",
+    summary: "Built the nonprofit's website, where families sign up and pay for kids' programs in English or French.",
+    stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Stripe"],
     project: "geniboo",
   },
   {
@@ -36,7 +38,8 @@ export const experience: Role[] = [
     end: "Present",
     location: "Waterloo, ON",
     current: true,
-    summary: "Write the software that helps a drone spot targets and correct its own flight.",
+    summary: "Write the software that lets a drone track targets and correct its own altitude and heading in real time.",
+    stack: ["Python", "multiprocessing", "MAVLink", "OpenCV"],
   },
   {
     id: "futuriq",
@@ -47,17 +50,18 @@ export const experience: Role[] = [
     start: "Jul 2024",
     end: "Oct 2024",
     location: "Brampton, ON",
-    summary: "Built a talking 3D avatar for a web app, plus a chatbot that recommends content.",
+    summary: "Built an interactive 3D digital human for the company's web app, plus a chatbot that recommends content.",
+    // No stack line: the resume's FuturIQ stack is still marked TODO (web interface stack unconfirmed).
   },
   {
     id: "club",
     // The club ran at St. Edmund Campion, so it uses the school's Bears logo.
     logo: { src: "/logos/campion-bears.png" },
-    role: "Founder & Instructor",
+    role: "Founder, President & Instructor",
     org: "AI and Game Development Club",
     start: "Sep 2024",
     end: "Jun 2025",
     location: "Brampton, ON",
-    summary: "Started my high school's AI club and taught 40+ students to build neural networks.",
+    summary: "Founded my school's AI club, wrote the curriculum and taught its 40+ members to build neural networks.",
   },
 ];

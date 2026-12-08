@@ -49,6 +49,11 @@ export default function ExperiencePage() {
                 </b>
               </h2>
               <p className="mt-3 max-w-[72ch] text-ink-2">{r.summary}</p>
+              {r.stack && (
+                <p className="mono mt-3">
+                  Stack — <b>{r.stack.join(", ")}</b>
+                </p>
+              )}
               {r.project && (
                 <Link href={`/work/${r.project}`} className="ghost mt-6 inline-block">
                   Read the project write-up <span className="arr">→</span>

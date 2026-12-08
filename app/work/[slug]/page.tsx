@@ -6,6 +6,7 @@ import { CoverPlate, StackPlate, StatPlate } from "@/components/plate";
 import { ArrowOut, MaybeLink, T } from "@/components/text";
 import { VideoPoster } from "@/components/video-poster";
 import { getProject, projects } from "@/content/projects";
+import { isTodo } from "@/content/types";
 
 export const dynamicParams = false;
 
@@ -81,7 +82,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </dl>
       </header>
 
-      {p.cover ? (
+      {p.cover && !isTodo(p.cover) ? (
         <div className="reveal">
           <CoverPlate project={p} sizes="(min-width: 1360px) 1250px, 100vw" priority className="aspect-[16/10] w-full" />
         </div>
@@ -126,7 +127,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         {p.video && (
           <Section label="Demo" wide>
             <div className="ph">
-              <VideoPoster id={p.video.id} title={p.video.title} designed={!p.cover} />
+              <VideoPoster id={p.video.id} title={p.video.title} designed={!p.cover || isTodo(p.cover)} />
             </div>
           </Section>
         )}
